@@ -76,3 +76,7 @@ description: Prepare a two-page architecture decision brief in Chinese by defaul
 - 尊重用户已作出的决定及已有实施授权。此技能是报告格式，不额外建立审批流程，也不重复请求已获授权的工作。
 - 用户要求继续设计时，一次展开当前指定模块。更新已有报告时突出改变的决定和影响；仅在需要完整新版时重发两页。
 - 交付前确认：问题与不做事项清楚；推荐有依据；核心模块、数据和流程相互一致；每项重要取舍包含代价与变更难度；假设没有写成事实；没有为篇幅隐藏关键风险；正文符合两页阅读预算。
+
+## 方法来源
+
+本技能的实证核查方法借鉴了 Dan McAteer 的 [Empirical Research](https://github.com/DannyMac180/skills/tree/main/empirical-research) 和 Haobing Chu 的 [Elemental Agent Skills](https://github.com/frankchu91/elemental-agent-skills)。两项工作的 MIT 许可全文见[第三方声明](THIRD_PARTY_NOTICES.md)。

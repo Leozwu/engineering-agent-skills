@@ -36,3 +36,7 @@ Lead with the verdict, confidence and reason. Give the strongest counterevidence
 For a substantial decision, use the existing change record, research note or decision log when documentation is in scope. Otherwise return a concise record in the response. Include the question, source references, predeclared criteria, reproducible commands or inputs, observed results and unresolved risks. Redact sensitive data. Propose reusable rule wording separately for recurring gaps and identify where it belongs. Leave policy edits to the authorized process.
 
 When a design brief is requested, pass the evidence and unresolved choices to `design-two-pager`. For authorized implementation, carry the proven constraints and regression cases into `repo-engineering-workflow`. If those skills are unavailable, provide the same handoff directly. Do not require another review for work already approved.
+
+## Credits
+
+This workflow draws on [Dan McAteer's Empirical Research](https://github.com/DannyMac180/skills/tree/main/empirical-research) and [Haobing Chu's Elemental Agent Skills](https://github.com/frankchu91/elemental-agent-skills). See [third-party notices](THIRD_PARTY_NOTICES.md) for both MIT licenses.

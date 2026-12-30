@@ -45,6 +45,14 @@ class Installation(unittest.TestCase):
             self.assertEqual((dest / RESEARCH / path).read_bytes(),
                              (ROOT / "skills" / RESEARCH / path).read_bytes())
 
+    def test_standalone_skills_keep_upstream_notices(self):
+        notices = (ROOT / "THIRD_PARTY_NOTICES.md").read_bytes()
+        for name in (RESEARCH, DESIGN):
+            with self.subTest(skill=name):
+                self.run_installer(name)
+                self.assertEqual((self.dest / name / "THIRD_PARTY_NOTICES.md").read_bytes(),
+                                 notices)
+
     def test_conflict_and_backup(self):
         for name in (DESIGN, ENGINEERING):
             (self.dest / name).mkdir(parents=True)
