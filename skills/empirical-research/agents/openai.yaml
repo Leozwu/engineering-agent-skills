@@ -1,0 +1,4 @@
+interface:
+  display_name: "Empirical Research"
+  short_description: "Test an engineering proposal against real evidence"
+  default_prompt: "Use $empirical-research to compare a proposed change with current behavior and test the strongest objection."

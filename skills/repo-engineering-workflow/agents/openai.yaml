@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repository Engineering Workflow"
+  short_description: "Make and verify scoped changes or review a Git diff"
+  default_prompt: "Use $repo-engineering-workflow to implement the requested change and report the verification results."

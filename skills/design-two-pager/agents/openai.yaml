@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Two-Pager"
+  short_description: "Summarize architecture and up to three key decisions"
+  default_prompt: "Use $design-two-pager to prepare a two-page Chinese design brief with trade-offs and reversal costs."
