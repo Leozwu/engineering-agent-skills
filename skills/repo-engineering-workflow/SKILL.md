@@ -64,3 +64,7 @@ For implementation, report the following concisely. For a review, include the ap
 - Test and build results
 - Anything not verified
 - Remaining risks or follow-up work
+
+## Credits
+
+Special thanks to **Mephsito23** for inspiring this repository engineering workflow.

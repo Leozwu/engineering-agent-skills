@@ -77,13 +77,15 @@ Validation checks the collection's directory names, flat metadata format, instru
 
 ## Acknowledgments
 
-The research workflow and the evidence checks in the design brief build on three contributions.
+Special thanks to my colleague **Mephsito23** for inspiring both [Design Two-Pager](skills/design-two-pager/SKILL.md) and [Repository Engineering Workflow](skills/repo-engineering-workflow/SKILL.md).
+
+The research workflow and the evidence checks in the design brief also draw on the following work.
 
 - **[Lauren Tan (@poteto)](https://x.com/poteto)** described how agents can use design principles, project goals and empirical research together.
 - **[Haobing Chu's Elemental Agent Skills](https://github.com/frankchu91/elemental-agent-skills)** showed how to connect decisions to measurable goals and preserve the evidence for future work.
 - **[Dan McAteer's Empirical Research](https://www.attentionheads.ai/p/empirical-research)** and the [accompanying skill](https://github.com/DannyMac180/skills/tree/main/empirical-research) inspired the practice of testing the strongest objection and stating what would change a recommendation.
 
-Thank you to all three for sharing their work. The [third-party notices](THIRD_PARTY_NOTICES.md) include both upstream MIT licenses and travel with each affected skill.
+The [third-party notices](THIRD_PARTY_NOTICES.md) include both upstream MIT licenses and accompany `empirical-research` and `design-two-pager`.
 
 ## License
 

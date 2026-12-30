@@ -18,4 +18,6 @@ Reserve space for ownership, failure handling, cost of reversal and choices stil
 
 ## Background
 
-The research workflow draws on Dan McAteer's [Empirical Research](https://www.attentionheads.ai/p/empirical-research) and [published skill](https://github.com/DannyMac180/skills/tree/main/empirical-research), and Haobing Chu's [Elemental Agent Skills](https://github.com/frankchu91/elemental-agent-skills). This collection combines those ideas with a two-page design review and a repository engineering workflow. Both projects credit [Lauren Tan (@poteto)](https://x.com/poteto) for the original three-skill approach. See the [third-party notices](../THIRD_PARTY_NOTICES.md) for the upstream licenses. Neither project is required at runtime.
+**Mephsito23** inspired the two-page design review and the repository engineering workflow.
+
+The research workflow draws on Dan McAteer's [Empirical Research](https://www.attentionheads.ai/p/empirical-research) and [published skill](https://github.com/DannyMac180/skills/tree/main/empirical-research), and Haobing Chu's [Elemental Agent Skills](https://github.com/frankchu91/elemental-agent-skills). Both projects credit [Lauren Tan (@poteto)](https://x.com/poteto) for the original three-skill approach. See the [third-party notices](../THIRD_PARTY_NOTICES.md) for the upstream licenses. Neither project is required at runtime.

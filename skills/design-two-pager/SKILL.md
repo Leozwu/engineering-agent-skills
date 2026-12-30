@@ -79,4 +79,6 @@ description: Prepare a two-page architecture decision brief in Chinese by defaul
 
 ## 方法来源
 
+感谢同事 **Mephsito23** 为两页设计与决策报告提供灵感。
+
 本技能的实证核查方法借鉴了 Dan McAteer 的 [Empirical Research](https://github.com/DannyMac180/skills/tree/main/empirical-research) 和 Haobing Chu 的 [Elemental Agent Skills](https://github.com/frankchu91/elemental-agent-skills)。两项工作的 MIT 许可全文见[第三方声明](THIRD_PARTY_NOTICES.md)。
